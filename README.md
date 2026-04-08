@@ -83,8 +83,6 @@ http://localhost:5173
 ## 👨‍💻 Developer
 **Kamran Khan**
 - GitHub: [@KamranKhan2k24](https://github.com/KamranKhan2k24)
-- YouTube: [YourKamranHere](https://youtube.com/@YourKamranHere)
-- Instagram: [@yourkamranhere](https://instagram.com/yourkamranhere)
-
+- 
 ## 📄 License
 MIT License
